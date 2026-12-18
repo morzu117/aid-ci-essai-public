@@ -1,0 +1,1 @@
+{"schema":"aid-ci-declaration/1","jobs":[{"nom":"essai","image":"node22","etapes":["node --version","test ! -e ECHEC"],"delaiMinutes":5}]}
