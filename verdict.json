@@ -1,0 +1,22 @@
+{
+  "schema": "aid-ci-verdict/1",
+  "depot": "essai-public",
+  "tete": "3126c37eb23c12963273695cf4a90443326f8119",
+  "main": "d33d6ceba84e6859f7e9e21d2d296fad742b4d1f",
+  "empreinte": "859ac156eedd30e868834f14118011f54f574444",
+  "conclusion": "failure",
+  "jobs": [
+    {
+      "nom": "essai",
+      "unite": "aid-ci-job@essai-public-3126c37eb23c12963273695cf4a90443326f8119-d33d6ceba84e6859f7e9e21d2d296fad742b4d1f-essai.service",
+      "conclusion": "failure",
+      "raison": "Sortie 127",
+      "debut": "2026-12-18T12:33:31.931Z",
+      "fin": "2026-12-18T12:33:33.118Z",
+      "invocation": "c0c50a4355ac4f3793f692a913a24908",
+      "journal": "CI dépôt essai-public tête 3126c37eb23c12963273695cf4a90443326f8119 main d33d6ceba84e6859f7e9e21d2d296fad742b4d1f job essai image localhost/aid-ci:d4651d6e8102a1116d429a75179c989d3b7eddafeb4ff4ce74339de270acf0ac (42a131e61776dd144de4b797e73afefc22b5bacfcb80b6dd7e7990d224cc6d03) déclaration 859ac156eedd30e868834f14118011f54f574444\nétapes, chacune dans son propre bash -euo pipefail -c\n+ node --version\n+ test ! -e ECHEC\n2026-12-18 13:33:32.752232793 +0100 CET m=+0.045150895 container create d663832a917af186e605f264e636ee32fb2268d3e96637c94ff2d5d1c1585dd2 (image=localhost/aid-ci:d4651d6e8102a1116d429a75179c989d3b7eddafeb4ff4ce74339de270acf0ac, name=aid-ci-3126c37eb23c12963273695cf4a90443326f8119-essai-82ea45e3fe290f4f, io.buildah.version=1.39.3)\n2026-12-18 13:33:32.733055171 +0100 CET m=+0.025973290 image pull 42a131e61776dd144de4b797e73afefc22b5bacfcb80b6dd7e7990d224cc6d03 localhost/aid-ci:d4651d6e8102a1116d429a75179c989d3b7eddafeb4ff4ce74339de270acf0ac\nFailed to mount empty tmpfs for pivot_root()\n: No such file or directory\nFailed to sandbox process, exiting\n2026-12-18 13:33:32.893862673 +0100 CET m=+0.186780776 container init d663832a917af186e605f264e636ee32fb2268d3e96637c94ff2d5d1c1585dd2 (image=localhost/aid-ci:d4651d6e8102a1116d429a75179c989d3b7eddafeb4ff4ce74339de270acf0ac, name=aid-ci-3126c37eb23c12963273695cf4a90443326f8119-essai-82ea45e3fe290f4f, io.buildah.version=1.39.3)\nError: pasta failed with exit code 1:\nFailed to mount empty tmpfs for pivot_root(): No such file or directory\nFailed to sandbox process, exiting\nSortie du job 127, durée 226 ms\n2026-12-18 13:33:32.97027282 +0100 CET m=+0.037400711 container remove d663832a917af186e605f264e636ee32fb2268d3e96637c94ff2d5d1c1585dd2 (image=localhost/aid-ci:d4651d6e8102a1116d429a75179c989d3b7eddafeb4ff4ce74339de270acf0ac, name=aid-ci-3126c37eb23c12963273695cf4a90443326f8119-essai-82ea45e3fe290f4f, io.buildah.version=1.39.3)\n"
+    }
+  ],
+  "juge_le": "2026-12-18T12:33:33.118Z",
+  "juge_par": "aid-ci-locale-morzu"
+}
