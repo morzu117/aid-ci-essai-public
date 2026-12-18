@@ -1,0 +1,22 @@
+{
+  "schema": "aid-ci-verdict/1",
+  "depot": "essai-public",
+  "tete": "9964ff2101e1c4f7d751d14e48c4de9ffd1aa4bf",
+  "main": "d33d6ceba84e6859f7e9e21d2d296fad742b4d1f",
+  "empreinte": "859ac156eedd30e868834f14118011f54f574444",
+  "conclusion": "action_required",
+  "jobs": [
+    {
+      "nom": "essai",
+      "unite": "aid-ci-job@essai-public-9964ff2101e1c4f7d751d14e48c4de9ffd1aa4bf-d33d6ceba84e6859f7e9e21d2d296fad742b4d1f-essai.service",
+      "conclusion": "action_required",
+      "raison": "Arrêt de l’unité en échec",
+      "debut": "2026-12-18T11:54:54.577Z",
+      "fin": "2026-12-18T11:54:54.842Z",
+      "invocation": null,
+      "journal": ""
+    }
+  ],
+  "juge_le": "2026-12-18T11:54:54.842Z",
+  "juge_par": "aid-ci-locale-morzu"
+}
