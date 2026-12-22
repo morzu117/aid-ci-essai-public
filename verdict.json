@@ -1,0 +1,29 @@
+{
+  "schema": "aid-ci-verdict/2",
+  "depot": "essai-public",
+  "tete": "a1ebf90b38fe5eb4c40c28c50e2111041da07e49",
+  "main": "d33d6ceba84e6859f7e9e21d2d296fad742b4d1f",
+  "empreinte": "859ac156eedd30e868834f14118011f54f574444",
+  "conclusion": "failure",
+  "jobs": [
+    {
+      "nom": "essai",
+      "unite": "aid-ci-job@essai-public-a1ebf90b38fe5eb4c40c28c50e2111041da07e49-d33d6ceba84e6859f7e9e21d2d296fad742b4d1f-essai.service",
+      "conclusion": "failure",
+      "raison": "Sortie 1",
+      "debut": "2026-12-18T12:33:18.774Z",
+      "fin": "2026-12-18T12:33:31.207Z",
+      "invocation": "49e91b51cc6d46e8b40f7cd31e512cbd",
+      "journal": "2026-12-18 13:33:19.868338114 +0100 CET m=+0.118694608 system refresh\n2026-12-18 13:33:24.183567595 +0100 CET m=+4.249739709 image build  42a131e61776dd144de4b797e73afefc22b5bacfcb80b6dd7e7990d224cc6d03\nCI dépôt essai-public tête a1ebf90b38fe5eb4c40c28c50e2111041da07e49 main d33d6ceba84e6859f7e9e21d2d296fad742b4d1f job essai image localhost/aid-ci:d4651d6e8102a1116d429a75179c989d3b7eddafeb4ff4ce74339de270acf0ac (42a131e61776dd144de4b797e73afefc22b5bacfcb80b6dd7e7990d224cc6d03) déclaration 859ac156eedd30e868834f14118011f54f574444\nétapes, chacune dans son propre bash -euo pipefail -c\n+ node --version\n+ test ! -e ECHEC\n2026-12-18 13:33:24.281986059 +0100 CET m=+0.037010715 image pull 42a131e61776dd144de4b797e73afefc22b5bacfcb80b6dd7e7990d224cc6d03 localhost/aid-ci:d4651d6e8102a1116d429a75179c989d3b7eddafeb4ff4ce74339de270acf0ac\n2026-12-18 13:33:30.785184774 +0100 CET m=+6.540209429 container create b4464b9f3034e718581666d4887a4cb4dbe88832f4f8737a4cd6941bf0af8587 (image=localhost/aid-ci:d4651d6e8102a1116d429a75179c989d3b7eddafeb4ff4ce74339de270acf0ac, name=aid-ci-a1ebf90b38fe5eb4c40c28c50e2111041da07e49-essai-d5362542b283c9b1, io.buildah.version=1.39.3)\n2026-12-18 13:33:30.905916661 +0100 CET m=+6.660941311 container init b4464b9f3034e718581666d4887a4cb4dbe88832f4f8737a4cd6941bf0af8587 (image=localhost/aid-ci:d4651d6e8102a1116d429a75179c989d3b7eddafeb4ff4ce74339de270acf0ac, name=aid-ci-a1ebf90b38fe5eb4c40c28c50e2111041da07e49-essai-d5362542b283c9b1, io.buildah.version=1.39.3)\n2026-12-18 13:33:30.90967869 +0100 CET m=+6.664703352 container start b4464b9f3034e718581666d4887a4cb4dbe88832f4f8737a4cd6941bf0af8587 (image=localhost/aid-ci:d4651d6e8102a1116d429a75179c989d3b7eddafeb4ff4ce74339de270acf0ac, name=aid-ci-a1ebf90b38fe5eb4c40c28c50e2111041da07e49-essai-d5362542b283c9b1, io.buildah.version=1.39.3)\n2026-12-18 13:33:30.912271962 +0100 CET m=+6.667296609 container attach b4464b9f3034e718581666d4887a4cb4dbe88832f4f8737a4cd6941bf0af8587 (image=localhost/aid-ci:d4651d6e8102a1116d429a75179c989d3b7eddafeb4ff4ce74339de270acf0ac, name=aid-ci-a1ebf90b38fe5eb4c40c28c50e2111041da07e49-essai-d5362542b283c9b1, io.buildah.version=1.39.3)\n+ node --version\nv22.24.0\n+ test ! -e ECHEC\n2026-12-18 13:33:30.923215231 +0100 CET m=+6.678239904 container died b4464b9f3034e718581666d4887a4cb4dbe88832f4f8737a4cd6941bf0af8587 (image=localhost/aid-ci:d4651d6e8102a1116d429a75179c989d3b7eddafeb4ff4ce74339de270acf0ac, name=aid-ci-a1ebf90b38fe5eb4c40c28c50e2111041da07e49-essai-d5362542b283c9b1, io.buildah.version=1.39.3)\nSortie du job 1, durée 6693 ms\n2026-12-18 13:33:31.004705892 +0100 CET m=+0.067594856 container remove b4464b9f3034e718581666d4887a4cb4dbe88832f4f8737a4cd6941bf0af8587 (image=localhost/aid-ci:d4651d6e8102a1116d429a75179c989d3b7eddafeb4ff4ce74339de270acf0ac, name=aid-ci-a1ebf90b38fe5eb4c40c28c50e2111041da07e49-essai-d5362542b283c9b1, io.buildah.version=1.39.3)\n"
+    }
+  ],
+  "juge_le": "2026-12-18T12:33:31.207Z",
+  "juge_par": "aid-ci-locale-morzu",
+  "revue": {
+    "chemins": [],
+    "trop_large": false,
+    "illisible": false
+  },
+  "refus": null,
+  "fusion": null
+}
