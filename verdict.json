@@ -1,0 +1,29 @@
+{
+  "schema": "aid-ci-verdict/2",
+  "depot": "essai-public",
+  "tete": "70593be4f760274e63e0ef3afca6419ca6f6ba44",
+  "main": "d33d6ceba84e6859f7e9e21d2d296fad742b4d1f",
+  "empreinte": "859ac156eedd30e868834f14118011f54f574444",
+  "conclusion": "success",
+  "jobs": [
+    {
+      "nom": "essai",
+      "unite": "aid-ci-job@essai-public-70593be4f760274e63e0ef3afca6419ca6f6ba44-d33d6ceba84e6859f7e9e21d2d296fad742b4d1f-essai.service",
+      "conclusion": "success",
+      "raison": "Sortie 0",
+      "debut": "2026-12-22T10:41:03.518Z",
+      "fin": "2026-12-22T10:41:04.734Z",
+      "invocation": "e17a580fe07c4a9ba4a88a3cf026ff36",
+      "journal": "CI dépôt essai-public tête 70593be4f760274e63e0ef3afca6419ca6f6ba44 main d33d6ceba84e6859f7e9e21d2d296fad742b4d1f job essai image localhost/aid-ci:d4651d6e8102a1116d429a75179c989d3b7eddafeb4ff4ce74339de270acf0ac (42a131e61776dd144de4b797e73afefc22b5bacfcb80b6dd7e7990d224cc6d03) déclaration 859ac156eedd30e868834f14118011f54f574444\nétapes, chacune dans son propre bash -euo pipefail -c\n+ node --version\n+ test ! -e ECHEC\n+ node --version\nv22.24.0\n+ test ! -e ECHEC\nSortie du job 0, durée 161 ms\n"
+    }
+  ],
+  "juge_le": "2026-12-22T10:41:04.734Z",
+  "juge_par": "aid-ci-locale-morzu",
+  "revue": {
+    "chemins": [],
+    "trop_large": false,
+    "illisible": false
+  },
+  "refus": null,
+  "fusion": null
+}
